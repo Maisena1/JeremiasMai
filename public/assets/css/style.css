@@ -1,0 +1,228 @@
+* {
+    font-family: "Tektur", sans-serif;
+    color: limegreen;
+}
+
+body {
+    background-color: black;
+}
+
+.contain_img img {
+    width: 100%;
+}
+
+.imgportada {
+    width: 100%;
+    transform: scale(1.3, 1.3);
+    height: min-content;
+}
+
+.articuloagregar {
+    font-size: 20px;
+}
+
+.button_content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+
+.form {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 80vh;
+    max-width: 300px;
+    padding: 10px;
+    margin: 0px auto 0px auto;
+    gap: 5px;
+    box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    -webkit-box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    -moz-box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+
+}
+
+.contain_img_login {
+    display: flex;
+    align-items: center;
+    width: 60%;
+    margin: auto;
+}
+
+.content_button {
+    display: flex;
+    padding: 5px;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.agregar {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-decoration: none;
+    background-color: black;
+    text-align: center;
+}
+
+.input {
+    background-color: black;
+}
+
+.ContentFilter {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    width: 2000px;
+}
+
+.proveedores_lista {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.proveedor {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+    text-align: start;
+    box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    -webkit-box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    -moz-box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    padding: 20px;
+}
+
+.nombreproveedor {
+    width: 200px;
+    text-align: center;
+}
+
+.contactoprov {
+    width: 150px;
+}
+
+.idproveedor {
+    width: 20px;
+}
+
+.editarprove {
+    width: 60px;
+    font-size: 15px;
+    background-color: black;
+}
+
+.button {
+    font-size: 15px;
+    text-decoration: none;
+    background-color: black;
+    padding: 5px;
+    cursor: pointer;
+    box-shadow: 0px 0px 38px -5px rgba(31, 230, 11, 0.75);
+    -webkit-box-shadow: 0px 0px 38px -5px rgba(31, 230, 11, 0.75);
+    -moz-box-shadow: 0px 0px 38px -5px rgba(31, 230, 11, 0.75);
+}
+
+.eliminarart,
+.editarart,
+.agregarart {
+    background-color: transparent;
+    font-size: 12px;
+    color: limegreen;
+}
+
+.lineas__lista {
+    text-align: start;
+    font-size: 15px;
+    margin: 5px;
+}
+
+#usuario,
+#password,
+.sumbit {
+    margin: 5px;
+}
+
+.buscador {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    width: 50%;
+    margin: auto;
+    padding: 5px;
+}
+
+
+.descripcionart,
+.fechaart,
+.precioart {
+    width: 11%;
+    text-align: start;
+    color: limegreen;
+}
+
+.eliminarart,
+.agregarart,
+.editarart {
+    width: 10%;
+    color: limegreen;
+}
+
+.idarticulo {
+    width: 7%;
+    color: limegreen;
+}
+
+.nombrearticulo {
+    width: 15%;
+    color: limegreen;
+}
+
+.descripcionart {
+    width: 15%;
+    color: limegreen;
+}
+
+.cantidadart {
+    width: 13%;
+    color: limegreen;
+}
+
+.articulos_lista {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 2px;
+    margin-top: 2px;
+    width: 100%;
+    color: limegreen;
+}
+
+.articulo {
+    color: limegreen;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+    padding: 5px;
+    height: 100px;
+    border: 2px solid limegreen;
+    box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    -webkit-box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+    -moz-box-shadow: 0px 0px 16px 6px rgba(21, 224, 18, 0.75) inset;
+}
+
+.lineas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: black;
+    margin-top: 2px;
+
+}
